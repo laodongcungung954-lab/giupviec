@@ -1,15 +1,24 @@
-WEBSITE AN PHÁT SG
+WEBSITE AN PHÁT SG - BẢN V2
 
-File chính: index.html
+File chính:
+- index.html
 
-Cách dùng:
+Đã bổ sung:
+- Mục Hồ sơ đang sẵn sàng tư vấn: 12 hồ sơ
+- Ảnh từng cô trong thư mục assets/workers
+- Mục thông tin doanh nghiệp/MST
+- Nút hỏi hồ sơ qua Zalo cho từng cô
+
+Cách cập nhật lên GitHub:
 1. Giải nén file ZIP.
-2. Upload toàn bộ thư mục lên GitHub Pages.
-3. Mở index.html để xem trước.
+2. Vào repo giupviec trên GitHub.
+3. Upload đè toàn bộ:
+   - index.html
+   - assets
+   - README.txt
+4. Commit changes.
+5. Chờ GitHub Pages build lại 1-3 phút.
 
-Thông tin đã gắn:
-- SĐT/Zalo: 0966519141
+Thông tin liên hệ:
+- Hotline/Zalo: 0966519141
 - Gmail: thangpham287201@gmail.com
-
-Ghi chú:
-Form hiện dùng mailto, khi khách bấm gửi sẽ mở app email. Nếu muốn data tự đổ về Gmail/Google Sheet, bước sau nên gắn Google Form hoặc Formspree.
